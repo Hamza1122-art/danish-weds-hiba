@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hiba Zahra & Danish Zaidi | Barat</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#f8efe6;font-family:'Poppins',sans-serif;color:#4a1a1a}
+.envelope-screen{position:fixed;inset:0;background:#5a0f1e;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:100;transition:0.8s;text-align:center;padding:20px}
+.envelope-screen.hide{transform:translateY(-100%)}
+.envelope{font-size:90px;cursor:pointer;animation:bounce 1.5s infinite}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-15px)}}
+.envelope-screen h1{font-family:'Great Vibes',cursive;color:#e8c87a;font-size:52px;margin:10px 0}
+.envelope-screen p{color:#fff;letter-spacing:3px;font-size:13px}
+.open-btn{background:#e8c87a;color:#5a0f1e;border:none;padding:14px 32px;border-radius:30px;font-weight:600;margin-top:22px;cursor:pointer;font-size:16px}
+.container{max-width:480px;margin:0 auto;background:#fffdf8;padding-bottom:40px}
+.top{height:8px;background:linear-gradient(90deg,#5a0f1e,#e8c87a,#5a0f1e)}
+.header{text-align:center;padding:35px 20px 10px}
+.bismillah{font-size:24px;color:#8a6d2b;margin-bottom:15px}
+.together{font-size:11px;letter-spacing:3px;color:#999;line-height:1.6}
+.hosts{font-family:'Cormorant Garamond',serif;font-size:20px;margin:12px 0;font-weight:600}
+.names{font-family:'Great Vibes',cursive;font-size:64px;color:#5a0f1e;line-height:1.05;margin:15px 0}
+.and{font-size:30px;color:#c9a24b}
+.divider{text-align:center;color:#c9a24b;font-size:22px;margin:15px 0}
+.card{background:#5a0f1e;color:#fff;margin:20px;border-radius:18px;padding:25px;text-align:center}
+.card h2{font-family:'Great Vibes',cursive;font-size:44px;color:#e8c87a}
+.date-box{display:flex;justify-content:center;gap:15px;margin:18px 0}
+.date-box div{border:1px solid #e8c87a;padding:10px 14px;border-radius:10px;min-width:85px}
+.date-box b{display:block;font-size:28px}
+.countdown{display:flex;justify-content:center;gap:10px;margin-top:15px;flex-wrap:wrap}
+.countdown div{background:#fff;color:#5a0f1e;padding:10px;border-radius:10px;min-width:62px}
+.countdown b{font-size:22px;display:block}
+.venue{padding:20px;text-align:center}
+.venue h3{font-family:'Great Vibes',cursive;font-size:38px;color:#5a0f1e}
+.venue p{margin:10px 0;line-height:1.7;font-size:14px}
+.btn{display:inline-block;background:#5a0f1e;color:#fff;padding:13px 26px;border-radius:30px;text-decoration:none;margin:8px 5px;font-size:14px}
+.btn.gold{background:#c9a24b}
+.footer{text-align:center;padding:20px;color:#888;font-size:13px;line-height:1.7}
+.music{position:fixed;bottom:15px;right:15px;background:#5a0f1e;color:#fff;width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:10;font-size:20px}
+</style>
+</head>
+<body>
+<div class="envelope-screen" id="env">
+<div class="envelope" onclick="openCard()">💌</div>
+<h1>Hiba & Danish</h1>
+<p>BARAT • 17 DECEMBER 2026 • LAHORE</p>
+<p style="letter-spacing:1px;font-size:12px;margin-top:8px;opacity:.8">Tap to open your invitation</p>
+<button class="open-btn" onclick="openCard()">Open Invitation ❤️</button>
+</div>
+<div class="container">
+<div class="top"></div>
+<div class="header">
+<div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+<div class="together">TOGETHER WITH JOYFUL HEARTS<br>AND THE BLESSINGS OF GOD</div>
+<div class="hosts">Mr. and Mrs. Nadeem Abbas Zaidi</div>
+<p style="font-size:13px;color:#888">invite you to share in the celebration of love as</p>
+<div class="names">Hiba Zahra<br><span class="and">&</span><br>Danish Zaidi</div>
+<p style="font-size:13px;color:#888">begin their journey together</p>
+</div>
+<div class="divider">✦ ─── ✦ ─── ✦</div>
+<div class="card">
+<h2>Barat</h2>
+<p style="letter-spacing:3px;font-size:12px;margin-top:5px">DECEMBER, 2026</p>
+<div class="date-box"><div><span>THU</span><b>17th</b><span>DEC</span></div><div><span>TIME</span><b>6:30</b><span>PM</span></div></div>
+<div class="countdown" id="countdown"></div>
+<p style="font-size:12px;margin-top:12px;opacity:.8">Counting down to the big day</p>
+</div>
+<div class="venue">
+<h3>Venue</h3>
+<p><b>Daffodils Marquee</b><br>Block FTC, 7, opposite Expo Center Road,<br>Johar Town, Lahore</p>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Daffodils+Marquee+Johar+Town+Lahore" target="_blank">📍 Get Directions</a><br>
+<a class="btn gold" href="https://wa.me/923001234567?text=Assalam-o-Alaikum, I will attend Barat of Hiba & Danish on 17 Dec" target="_blank">RSVP on WhatsApp</a>
+</div>
+<div class="divider">✦ ─── ✦ ─── ✦</div>
+<div class="footer">With love,<br><b>Nadeem Abbas Zaidi Family</b><br>#HibaWedsDanish</div>
+</div>
+<div class="music" onclick="toggleMusic()">🎵</div>
+<audio id="audio" loop><source src="https://www.bensound.com/bensound-music/bensound-tenderness.mp3" type="audio/mpeg"></audio>
+<script>
+function openCard(){document.getElementById('env').classList.add('hide');document.getElementById('audio').play().catch(()=>{});}
+function toggleMusic(){var a=document.getElementById('audio');if(a.paused)a.play();else a.pause();}
+var target=new Date("2026-12-17T18:30:00").getTime();
+setInterval(function(){var now=new Date().getTime();var d=target-now;var days=Math.floor(d/(1000*60*60*24));var hrs=Math.floor((d%(1000*60*60*24))/(1000*60*60));var min=Math.floor((d%(1000*60*60))/(1000*60));var sec=Math.floor((d%(1000*60))/1000);document.getElementById("countdown").innerHTML="<div><b>"+days+"</b>Days</div><div><b>"+hrs+"</b>Hours</div><div><b>"+min+"</b>Mins</div><div><b>"+sec+"</b>Secs</div>";},1000);
+</script>
+</body>
+</html>
